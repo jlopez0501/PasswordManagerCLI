@@ -1,6 +1,7 @@
 # CLI Password Manager
 # Apr 29, 2026
 # Joshua Lopez
+# Completed
 
 """
 Store passwords in an encrypted local file
