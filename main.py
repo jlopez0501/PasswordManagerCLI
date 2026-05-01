@@ -1,7 +1,7 @@
 # CLI Password Manager
 # Apr 29, 2026
 # Joshua Lopez
-# Completed
+# Test committ
 
 """
 Store passwords in an encrypted local file
