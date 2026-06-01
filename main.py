@@ -1,7 +1,5 @@
+#!/usr/bin/env python3
 # CLI Password Manager
-# Apr 29, 2026
-# Joshua Lopez
-# Test committ
 
 """
 Store passwords in an encrypted local file
@@ -76,18 +74,12 @@ def delete(fernet: Fernet, target_password: str, path: str = "passwords.txt"):
         with open(path, "wb") as file:
             for entry in remaining:
                 file.write(entry + b"\n")
-                
-
-
-
 
 def main():
     """Main execution logic"""
-
     fernet = get_fernet()
 
     if sys.argv[1] == "add":
-        
         add(fernet, sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "get":
         get(fernet, sys.argv[2])
