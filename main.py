@@ -73,10 +73,6 @@ def delete(fernet: Fernet, target_password: str, path: str = "passwords.txt"):
         with open(path, "wb") as file:
             for entry in remaining:
                 file.write(entry + b"\n")
-                
-
-
-
 
 def main():
     """Main execution logic"""
