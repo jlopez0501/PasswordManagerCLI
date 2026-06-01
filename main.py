@@ -80,11 +80,9 @@ def delete(fernet: Fernet, target_password: str, path: str = "passwords.txt"):
 
 def main():
     """Main execution logic"""
-
     fernet = get_fernet()
 
     if sys.argv[1] == "add":
-        
         add(fernet, sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "get":
         get(fernet, sys.argv[2])
